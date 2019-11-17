@@ -2,9 +2,13 @@
 
 1. Check out a clone of this repo to a location of your choice, such as:
 
-- `git clone https://github.com/lfelipe1501/Arch-MOTD.git`
+- `git clone https://github.com/blacknet76/Arch-MOTD`
 
 2. To install and use the MOTD you need to follow the following steps:
+
+At first you need `checkupdates` check if you have installed it otherwise install it with
+
+    pacman -S pacman-contrib 
 
 Locate and select the file corresponding to your Arch version:
 - `update_motd.sh`       :arrow_right:  Use it for desktop or laptop Archlinux Version
